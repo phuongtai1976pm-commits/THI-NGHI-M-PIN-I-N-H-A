@@ -1,0 +1,6 @@
+{
+  "name": "Phòng Thí Nghiệm Pin Điện Hóa 12",
+  "description": "Ứng dụng mô phỏng trực quan thí nghiệm pin điện hóa sinh động, hỗ trợ đo suất điện động, quan sát chuyển động dòng electron, ion cầu muối, tự sáng tạo pin galvanic và luyện tập trắc nghiệm chương trình Hóa học 12 mới.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
